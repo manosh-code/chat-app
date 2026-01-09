@@ -1,5 +1,5 @@
 {
-  "name": "mono_chatApp",
+  "name": "mono_chatapp",
   "private": true,
   "scripts": {
     "build": "turbo run build",
