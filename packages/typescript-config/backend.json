@@ -1,13 +1,13 @@
 {
   
   "compilerOptions": {
-    
-    "rootDir": "./src",
-    "outDir": "./dist",
 
-   
     "module": "nodenext",
     "target": "esnext",
+    "rootDir": "./src",
+    "outDir": "./dist",
+  
+
     "types": [],
     
 
